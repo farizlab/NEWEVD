@@ -1828,7 +1828,7 @@ server <- function(input, output, session) {
         p("Halaman ini memuat statistik inferensial: ANOVA, regresi linier berganda, regresi logistik biner, dan K-Means clustering. Setiap pengujian utama disertai hipotesis, keputusan, dan kesimpulan. Uji asumsi ditampilkan dengan keterangannya."),
         tags$hr(class = "page-divider"),
         
-        # ---------- 1. ANOVA ----------
+        # 1. ANOVA
         h3("1. ANOVA Satu Arah"),
         
         card(
@@ -1877,7 +1877,7 @@ server <- function(input, output, session) {
         
         tags$hr(class = "section-divider"),
         
-        # ---------- 2. REGRESI LINIER BERGANDA ----------
+        # 2. REGRESI LINIER BERGANDA
         h3("2. Regresi Linier Berganda"),
         
         card(
@@ -1937,7 +1937,7 @@ server <- function(input, output, session) {
         
         tags$hr(class = "section-divider"),
         
-        # ---------- 3. REGRESI LOGISTIK BINER ----------
+        # 3. REGRESI LOGISTIK BINER
         h3("3. Regresi Logistik Biner"),
         
         card(
@@ -2028,7 +2028,7 @@ server <- function(input, output, session) {
         
         tags$hr(class = "section-divider"),
         
-        # ---------- 4. K-MEANS ----------
+        # 4. K-MEANS
         h3("4. K-Means Clustering"),
         
         card(
